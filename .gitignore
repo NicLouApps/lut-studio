@@ -1,0 +1,6 @@
+__pycache__/
+*.bat
+QR_CODE_CELULAR.png
+iniciar_servidor.py
+.DS_Store
+Thumbs.db
